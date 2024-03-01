@@ -1,1 +1,0 @@
-Soluciones ya creadas para problemas comunes en la programación.
