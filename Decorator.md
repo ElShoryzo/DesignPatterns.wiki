@@ -61,7 +61,8 @@ public class PlayerDecorator : IPlayer
     {
         Player = player;
     }
-    // Las implementaciones en el decorator deben de ser virtuales porque se debe de poder modificar su comportamiento con override
+    // Las implementaciones en el decorator deben de ser virtuales porque se 
+    // debe de poder modificar su comportamiento con override
     public virtual int GetRemainingHP() => Player.GetRemainingHP(); 
     public virtual void AttackPlayer(IPlayer enemy) => Player.AttackPlayer(enemy);
 
@@ -84,8 +85,10 @@ public class SwordPlayerDecorator : PlayerDecorator
     {
         Sword = sword;
     }
-    // En caso de crear una nueva implementacion con override de un metodo, se debe de crear una nueva implementacion de otros metodos que utilicen dicho metodo,
-    // en este caso, se crea una nueva implementacion de AttackPlayer debido a que cambio la implementacion de GetTotalDamage, la cual es necesaria para AttackPlayer
+    // En caso de crear una nueva implementacion con override de un metodo, 
+    // se debe de crear una nueva implementacion de otros metodos que utilicen dicho metodo,
+    // en este caso, se crea una nueva implementacion de AttackPlayer debido a que cambio 
+    // la implementacion de GetTotalDamage, la cual es necesaria para AttackPlayer
     public override void AttackPlayer(IPlayer enemy) => enemy.Defend(GetTotalDamage());
     public override int GetTotalDamage() => Player.GetTotalDamage() + Sword.GetDamage();
 }
