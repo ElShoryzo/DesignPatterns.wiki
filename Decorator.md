@@ -2,7 +2,7 @@ El patrón **Decorator** es utilizado en los casos en donde una clase pueda tene
 
 Para comenzar se crea una interfaz / clase abstracta que incluya los métodos que pueden tener un diferente comportamiento según la variante.
 
-`
+```C#
 // Crear interfaz que tendra metodos que pueden cambiar su comportamiento en implementaciones
 public interface IPlayer
 {
@@ -12,4 +12,4 @@ public interface IPlayer
     void AttackPlayer(IPlayer enemy);
     void Defend(int incomingAttack);
 }
-`
+```
